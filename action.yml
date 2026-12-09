@@ -19,6 +19,9 @@ runs:
   using: "composite"
   steps:
     - uses: actions/setup-go@v7.1.0
+      with:
+        go-version: 'stable'
+
 
     - name: Login to Docker Hub
       if: inputs.registry_username != '' && inputs.registry_password != ''
